@@ -56,7 +56,7 @@ permalink: /vita/
 
 <ul class="cv-list cv-list--refs">
 {% for p in site.data.publications %}
-<li><span class="when">{{ p.year }}</span><span>{% include authors.html authors=p.authors %} {{ p.title }}. <em>{{ p.journal }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %}.{% if p.doi and p.doi != "" %} <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% elsif p.preprint and p.preprint != "" %} <a href="{{ p.preprint }}">Preprint</a>{% endif %}{% if p.pdf and p.pdf != "" %} · <a href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}{% case p.status %}{% when "in-review" %} <span class="tag tag--talk">Under review</span>{% when "accepted" %} <span class="tag tag--talk">In press</span>{% endcase %}</span></li>
+<li><span class="when">{{ p.year }}</span><span>{% include authors.html authors=p.authors %} {{ p.title }}. <em>{{ p.journal }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %}.{% if p.doi and p.doi != "" %} <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% elsif p.preprint and p.preprint != "" %} <a href="{{ p.preprint }}">Preprint</a>{% endif %}{% if p.pdf and p.pdf != "" %} · <a href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}{% case p.status %}{% when "in-review" %} <span class="tag tag--talk">Under review</span>{% when "submitted" %} <span class="tag tag--talk">Submitted</span>{% when "accepted" %} <span class="tag tag--talk">In press</span>{% endcase %}</span></li>
 {% endfor %}
 </ul>
 

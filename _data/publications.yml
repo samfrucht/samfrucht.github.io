@@ -4,9 +4,10 @@
 #  Papers are shown in the order listed here, so put the newest at the top.
 #  Fields you don't have can be left out entirely (e.g. no "code:" line).
 #
-#  status:  published | accepted | in-review | in-prep
+#  status:  published | accepted | in-review | submitted | in-prep
 #           All papers appear in one list. accepted -> "In press" tag,
-#           in-review -> "Under review" tag, in-prep -> "In preparation" tag.
+#           in-review -> "Under review" tag, submitted -> "Submitted" tag,
+#           in-prep -> "In preparation" tag.
 #  doi:      just the DOI, e.g. 10.1029/2024GL000000  -> "DOI" button
 #  preprint: link to a preprint (e.g. ESS Open Archive) -> "Preprint" button
 #  pdf:      a link, or a file you upload to assets/files/ (e.g. /assets/files/frucht2026jgr_manuscript.pdf)
@@ -17,10 +18,10 @@
 
 - title: "Tropical cyclone–extreme heat compound events exhibit amplified landfall cooling and rapid heat stress resurgence"
   authors: "Zhao, Y., Frucht, S., Raymond, C., & Baldwin, J. W."
-  journal: "Science Advances"
+  journal: "PNAS"
   year: 2026
-  status: in-review
-  preprint: "https://doi.org/10.22541/essoar.15004387/v3"
+  status: submitted
+  preprint: "https://essopenarchive.org/doi/full/10.22541/essoar.15004387/v3"
 
 - title: "Quantifying historical tropical cyclone-heat compound events using global climate models"
   authors: "Frucht, S., Camargo, S. J., Murakami, H., Lee, C.-Y., Matthews, T., Vecchi, G. A., Yang, W., & Baldwin, J. W."

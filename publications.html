@@ -10,7 +10,7 @@ title: Publications
 <ol class="entries">
 {% for p in pubs %}{% assign id = "bib-" | append: forloop.index %}
   <li class="entry">
-    <p class="entry__title">{{ p.title }}{% case p.status %}{% when "accepted" %} <span class="tag tag--talk">In press</span>{% when "in-review" %} <span class="tag tag--talk">Under review</span>{% when "in-prep" %} <span class="tag">In preparation</span>{% endcase %}</p>
+    <p class="entry__title">{{ p.title }}{% case p.status %}{% when "accepted" %} <span class="tag tag--talk">In press</span>{% when "in-review" %} <span class="tag tag--talk">Under review</span>{% when "submitted" %} <span class="tag tag--talk">Submitted</span>{% when "in-prep" %} <span class="tag">In preparation</span>{% endcase %}</p>
     <p class="entry__authors">{% include authors.html authors=p.authors %}{% if p.year %} ({{ p.year }}){% endif %}</p>
     <p class="entry__venue"><em>{{ p.journal }}</em>{% if p.details and p.details != "" %}, {{ p.details }}{% endif %}</p>
     {% capture btns %}
