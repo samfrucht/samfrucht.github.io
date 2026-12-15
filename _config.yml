@@ -50,6 +50,13 @@ cv_updated: "November 2026"          # shown on the Vita page
 job_market: "I am looking for postdoctoral and research opportunities beginning in Fall 2027, especially at the intersection of natural hazards and human impacts."
 # example: "I am on the job market for postdoctoral positions starting in 2027."
 
+# --- Visitor stats (private; only you can see them) --------------------------
+# Dashboard: https://sjf32514.goatcounter.com  (log in to view)
+# To stop counting your own visits, open this once on each device/browser:
+#   https://samfrucht.github.io/#toggle-goatcounter
+# Set to "" to turn visitor counting off.
+goatcounter: sjf32514
+
 # =============================================================================
 #  Technical settings — you shouldn't need to touch anything below here.
 # =============================================================================
